@@ -59,7 +59,7 @@ replying within a stated time.
 - Form asks name, email, and one open box: "What's going on, and what would you like to be different?" — Jacob
 - After sending: a thank-you on the page and a short confirmation email to the visitor. — Jacob
 - Promised reply time: within 2 business days. — Claude's recommendation; Jacob did not answer, so it stood
-- A plain email address (e.g. hello@kioswift.com) shown small under the form. — Jacob; the actual address is Jacob's to supply
+- A plain email address, info@kioswift.com, shown small under the form. — Jacob
 - A writing section exists from the start. — Jacob
 - One page or several, and the final copy, are settled at the design step, with input from the comparables. — Jacob
 - Articles are written in the Filament admin panel as Markdown, with a title, slug, summary and publish date; an article without a publish date, or with one in the future, is a draft and is not public. — Claude
